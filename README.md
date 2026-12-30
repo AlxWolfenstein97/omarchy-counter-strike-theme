@@ -49,6 +49,19 @@ Coming back to it later? Pick **Counter-Strike** in **Appearance > Theme**.
 10 wallpapers come with the theme. Flip through them with
 **Appearance > Background**, or `omarchy theme bg next`.
 
+| # | Wallpaper |
+|---|---|
+| 0 | Two counter-terrorists on navy, from the menu art |
+| 1 | Two counter-terrorists on lime, Condition Zero style |
+| 2 | Two GSG-9 officers in the dark |
+| 3 | Counter-terrorists on plain yellow |
+| 4 | Shootout at a village fountain |
+| 5 | A soldier in a dusty courtyard |
+| 6 | Holding a dark doorway |
+| 7 | AK fire in an office full of monitors |
+| 8 | Arctic troops in a snowy street |
+| last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
+
 Each wallpaper but the last starts with a short intro clip: the picture
 brightens in from dark and settles into place. The first one also has a calm
 loop, where the picture stays still and its lights slowly breathe.
@@ -59,8 +72,9 @@ with `omarchy theme bg intro disable`.
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
 `accent`, centered on `background`, at the same size and position. It's here
-for anyone who'd rather have plain colors that match the theme. It stays
-completely still: no intro, no loop.
+for anyone who'd rather have plain colors that match the theme. When you
+switch to it, a glance of light crosses the letters once, like on Omarchy's
+About screen. After that it stays completely still.
 
 ## There's more
 
@@ -184,7 +198,7 @@ palette of the Noctalia shell, where the itch to theme everything started.
 | `colors.toml` | The palette: the theme itself |
 | `keyboard.rgb` | Keyboard backlight color |
 | `backgrounds/` | Wallpapers |
-| `backgrounds/intros/` | One intro clip per wallpaper, named after it (all but the wordmark) |
+| `backgrounds/intros/` | One intro clip per wallpaper, named after it |
 | `backgrounds/loops/` | The looping clip for the first wallpaper |
 | `preview.png` | The picture in Omarchy's theme picker |
 | `icon.txt` / `logo.txt`, `about.txt` / `screensaver.txt` | About and screensaver text art |
