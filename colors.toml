@@ -1,9 +1,9 @@
 mode = "dark"
 
-# GoldSrc pack — HUD amber + CT navy on menu black
+# GoldSrc pack — menu gold + CT navy on menu black
 # Loud accent for Limine / borders; pastel ANSI + lifted darker_background
 # for OmaVT/TTY.
-accent = "#FFD040"
+accent = "#E8B941"
 selection = "#433D24"
 muted = "#6A6850"
 
@@ -17,21 +17,21 @@ dark_foreground = "#8A8660"
 light_foreground = "#D4D0B8"
 bright_foreground = "#FFFFFF"
 
-hyprland_active_border = "rgba(FFD040ee) rgba(5A8AD0ee) 45deg"
+hyprland_active_border = "rgba(E8B941ee) rgba(5A8AD0ee) 45deg"
 hyprland_inactive_border = "rgba(3B475Daa)"
 
-red = "#F87F76"
-yellow = "#FFD040"
+red = "#E8737A"
+yellow = "#E8B941"
 orange = "#FCB064"
-green = "#8AD87D"
+green = "#6CCB62"
 cyan = "#7BCDE0"
 blue = "#5A8AD0"
 magenta = "#EC9DC7"
 brown = "#8A5A30"
 
 bright_red = "#F99A92"
-bright_yellow = "#FFE070"
-bright_green = "#A6E493"
+bright_yellow = "#F3D27A"
+bright_green = "#93DD8B"
 bright_cyan = "#95D9EB"
 bright_blue = "#80A8E0"
 bright_magenta = "#F3B7D5"
