@@ -60,6 +60,7 @@ Coming back to it later? Pick **Counter-Strike** in **Appearance > Theme**.
 | 6 | Holding a dark doorway |
 | 7 | AK fire in an office full of monitors |
 | 8 | Arctic troops in a snowy street |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark sprayed on a wall, inside a crosshair |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: a radar sweep goes
